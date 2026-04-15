@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.box{
+    margin: 100px auto;
+    display: flex;
+}
+
+.box span{
+    font-size: 60px;
+}
+
+.katak{
+    font-size: 60px;
+}
